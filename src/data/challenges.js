@@ -1,0 +1,66 @@
+export const navItems = [
+  ["overview", "◉", "Overview"],
+  ["repository", "⌘", "Repository"],
+  ["factory", "✦", "Challenge Factory"],
+  ["library", "◧", "Challenge Library"],
+  ["validation", "✓", "Validation Lab"],
+  ["reports", "▥", "Evaluation Reports"],
+];
+export const initialChallenges = [
+  {
+    id: "CF-001",
+    title: "Implement Discount Coupon Validation",
+    cat: "Business logic",
+    level: "Medium",
+    status: "Validated",
+    desc: "Add percentage and fixed-amount coupons with expiry, eligibility and order-total safeguards.",
+    criteria: [
+      "Accept valid coupon codes",
+      "Reject expired or unknown codes",
+      "Never discount below zero",
+      "Preserve existing checkout behaviour",
+    ],
+  },
+  {
+    id: "CF-002",
+    title: "Add Product Search and Filtering",
+    cat: "API development",
+    level: "Easy",
+    status: "Validated",
+    desc: "Implement product search with category filters, pagination and predictable empty-result behaviour.",
+    criteria: [
+      "Search by product name",
+      "Filter by category",
+      "Support pagination",
+      "Return stable response schema",
+    ],
+  },
+  {
+    id: "CF-003",
+    title: "Prevent Duplicate Coupon Redemption",
+    cat: "Security",
+    level: "Hard",
+    status: "Needs review",
+    desc: "Ensure coupon redemption is authorized and cannot be replayed or applied twice.",
+    criteria: [
+      "Verify user ownership",
+      "Prevent replay",
+      "Handle concurrent requests",
+      "Audit redemption attempts",
+    ],
+  },
+  {
+    id: "CF-004",
+    title: "Inventory Reservation Under Load",
+    cat: "Performance",
+    level: "Hard",
+    status: "Validated",
+    desc: "Reserve inventory safely during concurrent checkout requests without overselling stock.",
+    criteria: [
+      "Atomic reservation",
+      "Reject insufficient stock",
+      "Release expired reservations",
+      "Preserve inventory consistency",
+    ],
+  },
+];

@@ -1,0 +1,8 @@
+{
+  "id": "command-aliases",
+  "title": "Configurable command aliases",
+  "description": "Add opt-in alternate command invocation names with deterministic help output and collision handling.",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "status": "DRAFT_NOT_NOVELTY_VERIFIED",
+  "warning": "Audit source, docs, changelog and tests at the pinned SHA. Replace if behaviour already exists."
+}

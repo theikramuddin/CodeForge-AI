@@ -1,0 +1,2851 @@
+{
+  "repository": "pallets/click",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "modules": [
+    {
+      "path": "src/click/__init__.py",
+      "functions": [
+        {
+          "name": "__getattr__",
+          "line": 76
+        }
+      ],
+      "classes": []
+    },
+    {
+      "path": "src/click/_compat.py",
+      "functions": [
+        {
+          "name": "_make_text_stream",
+          "line": 22
+        },
+        {
+          "name": "is_ascii_encoding",
+          "line": 43
+        },
+        {
+          "name": "get_best_encoding",
+          "line": 51
+        },
+        {
+          "name": "_is_binary_reader",
+          "line": 154
+        },
+        {
+          "name": "_is_binary_writer",
+          "line": 163
+        },
+        {
+          "name": "_find_binary_reader",
+          "line": 176
+        },
+        {
+          "name": "_find_binary_writer",
+          "line": 194
+        },
+        {
+          "name": "_stream_is_misconfigured",
+          "line": 212
+        },
+        {
+          "name": "_is_compat_stream_attr",
+          "line": 221
+        },
+        {
+          "name": "_is_compatible_text_stream",
+          "line": 230
+        },
+        {
+          "name": "_force_correct_text_stream",
+          "line": 241
+        },
+        {
+          "name": "_force_correct_text_reader",
+          "line": 287
+        },
+        {
+          "name": "_force_correct_text_writer",
+          "line": 303
+        },
+        {
+          "name": "get_binary_stdin",
+          "line": 319
+        },
+        {
+          "name": "get_binary_stdout",
+          "line": 326
+        },
+        {
+          "name": "get_binary_stderr",
+          "line": 333
+        },
+        {
+          "name": "get_text_stdin",
+          "line": 340
+        },
+        {
+          "name": "get_text_stdout",
+          "line": 347
+        },
+        {
+          "name": "get_text_stderr",
+          "line": 354
+        },
+        {
+          "name": "_wrap_io_open",
+          "line": 361
+        },
+        {
+          "name": "open_stream",
+          "line": 374
+        },
+        {
+          "name": "strip_ansi",
+          "line": 491
+        },
+        {
+          "name": "_is_jupyter_kernel_output",
+          "line": 495
+        },
+        {
+          "name": "should_strip_ansi",
+          "line": 502
+        },
+        {
+          "name": "term_len",
+          "line": 536
+        },
+        {
+          "name": "isatty",
+          "line": 540
+        },
+        {
+          "name": "_make_cached_stream_func",
+          "line": 547
+        },
+        {
+          "name": "__init__",
+          "line": 60
+        },
+        {
+          "name": "__del__",
+          "line": 74
+        },
+        {
+          "name": "isatty",
+          "line": 80
+        },
+        {
+          "name": "__init__",
+          "line": 95
+        },
+        {
+          "name": "__getattr__",
+          "line": 105
+        },
+        {
+          "name": "read1",
+          "line": 108
+        },
+        {
+          "name": "readable",
+          "line": 116
+        },
+        {
+          "name": "writable",
+          "line": 128
+        },
+        {
+          "name": "seekable",
+          "line": 143
+        },
+        {
+          "name": "__init__",
+          "line": 456
+        },
+        {
+          "name": "name",
+          "line": 463
+        },
+        {
+          "name": "close",
+          "line": 466
+        },
+        {
+          "name": "__getattr__",
+          "line": 473
+        },
+        {
+          "name": "__enter__",
+          "line": 476
+        },
+        {
+          "name": "__exit__",
+          "line": 479
+        },
+        {
+          "name": "__repr__",
+          "line": 487
+        },
+        {
+          "name": "_get_argv_encoding",
+          "line": 520
+        },
+        {
+          "name": "_get_argv_encoding",
+          "line": 527
+        },
+        {
+          "name": "_get_windows_console_stream",
+          "line": 530
+        },
+        {
+          "name": "func",
+          "line": 553
+        }
+      ],
+      "classes": [
+        {
+          "name": "_NonClosingTextIOWrapper",
+          "line": 59
+        },
+        {
+          "name": "_FixupStream",
+          "line": 85
+        },
+        {
+          "name": "_AtomicFile",
+          "line": 455
+        }
+      ]
+    },
+    {
+      "path": "src/click/_termui_impl.py",
+      "functions": [
+        {
+          "name": "_resolve_pager_command",
+          "line": 423
+        },
+        {
+          "name": "_pager_contextmanager",
+          "line": 449
+        },
+        {
+          "name": "get_pager_file",
+          "line": 495
+        },
+        {
+          "name": "_less_uses_raw_mode",
+          "line": 518
+        },
+        {
+          "name": "_pipepager",
+          "line": 547
+        },
+        {
+          "name": "_tempfilepager",
+          "line": 634
+        },
+        {
+          "name": "_nullpager",
+          "line": 669
+        },
+        {
+          "name": "open_url",
+          "line": 797
+        },
+        {
+          "name": "_translate_ch_to_exc",
+          "line": 867
+        },
+        {
+          "name": "__init__",
+          "line": 44
+        },
+        {
+          "name": "__enter__",
+          "line": 115
+        },
+        {
+          "name": "__exit__",
+          "line": 120
+        },
+        {
+          "name": "__iter__",
+          "line": 128
+        },
+        {
+          "name": "__next__",
+          "line": 134
+        },
+        {
+          "name": "render_finish",
+          "line": 142
+        },
+        {
+          "name": "pct",
+          "line": 157
+        },
+        {
+          "name": "time_per_iteration",
+          "line": 163
+        },
+        {
+          "name": "eta",
+          "line": 169
+        },
+        {
+          "name": "format_eta",
+          "line": 174
+        },
+        {
+          "name": "format_pos",
+          "line": 195
+        },
+        {
+          "name": "format_pct",
+          "line": 201
+        },
+        {
+          "name": "format_bar",
+          "line": 204
+        },
+        {
+          "name": "format_progress_line",
+          "line": 223
+        },
+        {
+          "name": "render_progress",
+          "line": 250
+        },
+        {
+          "name": "make_step",
+          "line": 296
+        },
+        {
+          "name": "update",
+          "line": 318
+        },
+        {
+          "name": "finish",
+          "line": 344
+        },
+        {
+          "name": "generator",
+          "line": 349
+        },
+        {
+          "name": "__init__",
+          "line": 397
+        },
+        {
+          "name": "write",
+          "line": 401
+        },
+        {
+          "name": "writelines",
+          "line": 407
+        },
+        {
+          "name": "flush",
+          "line": 411
+        },
+        {
+          "name": "close",
+          "line": 414
+        },
+        {
+          "name": "__getattr__",
+          "line": 419
+        },
+        {
+          "name": "__init__",
+          "line": 682
+        },
+        {
+          "name": "get_editor",
+          "line": 694
+        },
+        {
+          "name": "edit_files",
+          "line": 711
+        },
+        {
+          "name": "edit",
+          "line": 742
+        },
+        {
+          "name": "edit",
+          "line": 747
+        },
+        {
+          "name": "edit",
+          "line": 749
+        },
+        {
+          "name": "_unquote_file",
+          "line": 800
+        },
+        {
+          "name": "raw_terminal",
+          "line": 882
+        },
+        {
+          "name": "getchar",
+          "line": 885
+        },
+        {
+          "name": "raw_terminal",
+          "line": 936
+        },
+        {
+          "name": "getchar",
+          "line": 962
+        }
+      ],
+      "classes": [
+        {
+          "name": "ProgressBar",
+          "line": 43
+        },
+        {
+          "name": "_PagerWriter",
+          "line": 383
+        },
+        {
+          "name": "Editor",
+          "line": 681
+        }
+      ]
+    },
+    {
+      "path": "src/click/_textwrap.py",
+      "functions": [
+        {
+          "name": "_truncate_visible",
+          "line": 11
+        },
+        {
+          "name": "_handle_long_word",
+          "line": 48
+        },
+        {
+          "name": "_wrap_chunks",
+          "line": 66
+        },
+        {
+          "name": "extra_indent",
+          "line": 165
+        },
+        {
+          "name": "indent_only",
+          "line": 177
+        }
+      ],
+      "classes": [
+        {
+          "name": "TextWrapper",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "path": "src/click/_utils.py",
+      "functions": [
+        {
+          "name": "__repr__",
+          "line": 18
+        },
+        {
+          "name": "__copy__",
+          "line": 21
+        },
+        {
+          "name": "__deepcopy__",
+          "line": 24
+        },
+        {
+          "name": "__reduce_ex__",
+          "line": 27
+        }
+      ],
+      "classes": [
+        {
+          "name": "Sentinel",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "path": "src/click/_winconsole.py",
+      "functions": [
+        {
+          "name": "_get_text_stdin",
+          "line": 222
+        },
+        {
+          "name": "_get_text_stdout",
+          "line": 232
+        },
+        {
+          "name": "_get_text_stderr",
+          "line": 242
+        },
+        {
+          "name": "_is_console",
+          "line": 259
+        },
+        {
+          "name": "_get_windows_console_stream",
+          "line": 272
+        },
+        {
+          "name": "get_buffer",
+          "line": 101
+        },
+        {
+          "name": "__init__",
+          "line": 115
+        },
+        {
+          "name": "isatty",
+          "line": 118
+        },
+        {
+          "name": "readable",
+          "line": 124
+        },
+        {
+          "name": "readinto",
+          "line": 127
+        },
+        {
+          "name": "writable",
+          "line": 159
+        },
+        {
+          "name": "_get_error_message",
+          "line": 163
+        },
+        {
+          "name": "write",
+          "line": 170
+        },
+        {
+          "name": "__init__",
+          "line": 191
+        },
+        {
+          "name": "name",
+          "line": 196
+        },
+        {
+          "name": "write",
+          "line": 199
+        },
+        {
+          "name": "writelines",
+          "line": 208
+        },
+        {
+          "name": "__getattr__",
+          "line": 212
+        },
+        {
+          "name": "isatty",
+          "line": 215
+        },
+        {
+          "name": "__repr__",
+          "line": 218
+        }
+      ],
+      "classes": [
+        {
+          "name": "_WindowsConsoleRawIOBase",
+          "line": 114
+        },
+        {
+          "name": "_WindowsConsoleReader",
+          "line": 123
+        },
+        {
+          "name": "_WindowsConsoleWriter",
+          "line": 158
+        },
+        {
+          "name": "ConsoleStream",
+          "line": 190
+        },
+        {
+          "name": "Py_buffer",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "path": "src/click/core.py",
+      "functions": [
+        {
+          "name": "_complete_visible_commands",
+          "line": 63
+        },
+        {
+          "name": "_check_nested_chain",
+          "line": 82
+        },
+        {
+          "name": "_echo_aborted",
+          "line": 102
+        },
+        {
+          "name": "_format_deprecated_label",
+          "line": 107
+        },
+        {
+          "name": "_format_deprecated_suffix",
+          "line": 115
+        },
+        {
+          "name": "batch",
+          "line": 124
+        },
+        {
+          "name": "augment_usage_errors",
+          "line": 129
+        },
+        {
+          "name": "iter_params_for_processing",
+          "line": 147
+        },
+        {
+          "name": "_check_iter",
+          "line": 2199
+        },
+        {
+          "name": "__getattr__",
+          "line": 3804
+        },
+        {
+          "name": "sort_key",
+          "line": 163
+        },
+        {
+          "name": "__init__",
+          "line": 345
+        },
+        {
+          "name": "protected_args",
+          "line": 521
+        },
+        {
+          "name": "to_info_dict",
+          "line": 532
+        },
+        {
+          "name": "__enter__",
+          "line": 553
+        },
+        {
+          "name": "__exit__",
+          "line": 558
+        },
+        {
+          "name": "scope",
+          "line": 573
+        },
+        {
+          "name": "meta",
+          "line": 611
+        },
+        {
+          "name": "make_formatter",
+          "line": 638
+        },
+        {
+          "name": "with_resource",
+          "line": 652
+        },
+        {
+          "name": "call_on_close",
+          "line": 681
+        },
+        {
+          "name": "close",
+          "line": 693
+        },
+        {
+          "name": "_close_with_exception_info",
+          "line": 700
+        },
+        {
+          "name": "command_path",
+          "line": 719
+        },
+        {
+          "name": "find_root",
+          "line": 737
+        },
+        {
+          "name": "find_object",
+          "line": 744
+        },
+        {
+          "name": "ensure_object",
+          "line": 756
+        },
+        {
+          "name": "_default_map_has",
+          "line": 765
+        },
+        {
+          "name": "lookup_default",
+          "line": 780
+        },
+        {
+          "name": "lookup_default",
+          "line": 785
+        },
+        {
+          "name": "lookup_default",
+          "line": 789
+        },
+        {
+          "name": "fail",
+          "line": 811
+        },
+        {
+          "name": "abort",
+          "line": 819
+        },
+        {
+          "name": "exit",
+          "line": 823
+        },
+        {
+          "name": "get_usage",
+          "line": 833
+        },
+        {
+          "name": "get_help",
+          "line": 839
+        },
+        {
+          "name": "_make_sub_context",
+          "line": 845
+        },
+        {
+          "name": "invoke",
+          "line": 854
+        },
+        {
+          "name": "invoke",
+          "line": 859
+        },
+        {
+          "name": "invoke",
+          "line": 861
+        },
+        {
+          "name": "forward",
+          "line": 913
+        },
+        {
+          "name": "set_parameter_source",
+          "line": 932
+        },
+        {
+          "name": "get_parameter_source",
+          "line": 941
+        },
+        {
+          "name": "__init__",
+          "line": 1036
+        },
+        {
+          "name": "to_info_dict",
+          "line": 1080
+        },
+        {
+          "name": "__repr__",
+          "line": 1091
+        },
+        {
+          "name": "get_usage",
+          "line": 1094
+        },
+        {
+          "name": "get_params",
+          "line": 1103
+        },
+        {
+          "name": "format_usage",
+          "line": 1159
+        },
+        {
+          "name": "collect_usage_pieces",
+          "line": 1167
+        },
+        {
+          "name": "get_help_option_names",
+          "line": 1178
+        },
+        {
+          "name": "get_help_option",
+          "line": 1193
+        },
+        {
+          "name": "make_parser",
+          "line": 1227
+        },
+        {
+          "name": "get_help",
+          "line": 1234
+        },
+        {
+          "name": "get_short_help_str",
+          "line": 1243
+        },
+        {
+          "name": "format_help",
+          "line": 1259
+        },
+        {
+          "name": "format_help_text",
+          "line": 1278
+        },
+        {
+          "name": "format_options",
+          "line": 1296
+        },
+        {
+          "name": "format_arguments",
+          "line": 1308
+        },
+        {
+          "name": "format_epilog",
+          "line": 1321
+        },
+        {
+          "name": "make_context",
+          "line": 1330
+        },
+        {
+          "name": "parse_args",
+          "line": 1367
+        },
+        {
+          "name": "invoke",
+          "line": 1400
+        },
+        {
+          "name": "shell_complete",
+          "line": 1416
+        },
+        {
+          "name": "main",
+          "line": 1464
+        },
+        {
+          "name": "main",
+          "line": 1474
+        },
+        {
+          "name": "main",
+          "line": 1483
+        },
+        {
+          "name": "_main_shell_completion",
+          "line": 1619
+        },
+        {
+          "name": "__call__",
+          "line": 1651
+        },
+        {
+          "name": "__subclasscheck__",
+          "line": 1657
+        },
+        {
+          "name": "__instancecheck__",
+          "line": 1660
+        },
+        {
+          "name": "__init__",
+          "line": 1730
+        },
+        {
+          "name": "to_info_dict",
+          "line": 1785
+        },
+        {
+          "name": "add_command",
+          "line": 1803
+        },
+        {
+          "name": "command",
+          "line": 1814
+        },
+        {
+          "name": "command",
+          "line": 1817
+        },
+        {
+          "name": "command",
+          "line": 1821
+        },
+        {
+          "name": "group",
+          "line": 1863
+        },
+        {
+          "name": "group",
+          "line": 1866
+        },
+        {
+          "name": "group",
+          "line": 1870
+        },
+        {
+          "name": "result_callback",
+          "line": 1914
+        },
+        {
+          "name": "get_command",
+          "line": 1959
+        },
+        {
+          "name": "list_commands",
+          "line": 1965
+        },
+        {
+          "name": "collect_usage_pieces",
+          "line": 1969
+        },
+        {
+          "name": "format_options",
+          "line": 1974
+        },
+        {
+          "name": "format_commands",
+          "line": 1978
+        },
+        {
+          "name": "parse_args",
+          "line": 2006
+        },
+        {
+          "name": "invoke",
+          "line": 2020
+        },
+        {
+          "name": "resolve_command",
+          "line": 2088
+        },
+        {
+          "name": "shell_complete",
+          "line": 2114
+        },
+        {
+          "name": "__init__",
+          "line": 2159
+        },
+        {
+          "name": "add_source",
+          "line": 2169
+        },
+        {
+          "name": "get_command",
+          "line": 2173
+        },
+        {
+          "name": "list_commands",
+          "line": 2190
+        },
+        {
+          "name": "__init__",
+          "line": 2328
+        },
+        {
+          "name": "_hide_unset",
+          "line": 2410
+        },
+        {
+          "name": "to_info_dict",
+          "line": 2417
+        },
+        {
+          "name": "__repr__",
+          "line": 2443
+        },
+        {
+          "name": "_parse_decls",
+          "line": 2447
+        },
+        {
+          "name": "human_readable_name",
+          "line": 2452
+        },
+        {
+          "name": "make_metavar",
+          "line": 2458
+        },
+        {
+          "name": "get_default",
+          "line": 2473
+        },
+        {
+          "name": "get_default",
+          "line": 2478
+        },
+        {
+          "name": "get_default",
+          "line": 2482
+        },
+        {
+          "name": "add_to_parser",
+          "line": 2516
+        },
+        {
+          "name": "consume_value",
+          "line": 2518
+        },
+        {
+          "name": "type_cast_value",
+          "line": 2566
+        },
+        {
+          "name": "value_is_missing",
+          "line": 2622
+        },
+        {
+          "name": "process_value",
+          "line": 2640
+        },
+        {
+          "name": "resolve_envvar_value",
+          "line": 2702
+        },
+        {
+          "name": "value_from_envvar",
+          "line": 2747
+        },
+        {
+          "name": "handle_parse_result",
+          "line": 2763
+        },
+        {
+          "name": "get_help_record",
+          "line": 2851
+        },
+        {
+          "name": "get_usage_pieces",
+          "line": 2854
+        },
+        {
+          "name": "get_error_hint",
+          "line": 2857
+        },
+        {
+          "name": "shell_complete",
+          "line": 2867
+        },
+        {
+          "name": "__init__",
+          "line": 2983
+        },
+        {
+          "name": "is_bool_flag",
+          "line": 3061
+        },
+        {
+          "name": "flag_activation_value",
+          "line": 3070
+        },
+        {
+          "name": "_infer_flag_kind",
+          "line": 3082
+        },
+        {
+          "name": "_pick_type",
+          "line": 3115
+        },
+        {
+          "name": "_resolve_lazy_default",
+          "line": 3154
+        },
+        {
+          "name": "_validate",
+          "line": 3178
+        },
+        {
+          "name": "to_info_dict",
+          "line": 3200
+        },
+        {
+          "name": "get_default",
+          "line": 3222
+        },
+        {
+          "name": "get_error_hint",
+          "line": 3254
+        },
+        {
+          "name": "_parse_decls",
+          "line": 3264
+        },
+        {
+          "name": "add_to_parser",
+          "line": 3325
+        },
+        {
+          "name": "get_help_spec",
+          "line": 3367
+        },
+        {
+          "name": "get_help_record",
+          "line": 3398
+        },
+        {
+          "name": "get_help_extra",
+          "line": 3423
+        },
+        {
+          "name": "prompt_for_value",
+          "line": 3506
+        },
+        {
+          "name": "resolve_envvar_value",
+          "line": 3555
+        },
+        {
+          "name": "value_from_envvar",
+          "line": 3579
+        },
+        {
+          "name": "consume_value",
+          "line": 3627
+        },
+        {
+          "name": "process_value",
+          "line": 3683
+        },
+        {
+          "name": "__init__",
+          "line": 3713
+        },
+        {
+          "name": "human_readable_name",
+          "line": 3736
+        },
+        {
+          "name": "make_metavar",
+          "line": 3741
+        },
+        {
+          "name": "_parse_decls",
+          "line": 3760
+        },
+        {
+          "name": "get_usage_pieces",
+          "line": 3779
+        },
+        {
+          "name": "get_help_record",
+          "line": 3782
+        },
+        {
+          "name": "get_error_hint",
+          "line": 3795
+        },
+        {
+          "name": "add_to_parser",
+          "line": 3800
+        },
+        {
+          "name": "decorator",
+          "line": 1852
+        },
+        {
+          "name": "decorator",
+          "line": 1904
+        },
+        {
+          "name": "decorator",
+          "line": 1943
+        },
+        {
+          "name": "_process_result",
+          "line": 2021
+        },
+        {
+          "name": "check_iter",
+          "line": 2576
+        },
+        {
+          "name": "_write_opts",
+          "line": 3378
+        },
+        {
+          "name": "function",
+          "line": 1950
+        },
+        {
+          "name": "convert",
+          "line": 2591
+        },
+        {
+          "name": "convert",
+          "line": 2596
+        },
+        {
+          "name": "convert",
+          "line": 2601
+        }
+      ],
+      "classes": [
+        {
+          "name": "ParameterSource",
+          "line": 174
+        },
+        {
+          "name": "Context",
+          "line": 213
+        },
+        {
+          "name": "Command",
+          "line": 960
+        },
+        {
+          "name": "_FakeSubclassCheck",
+          "line": 1656
+        },
+        {
+          "name": "_BaseCommand",
+          "line": 1664
+        },
+        {
+          "name": "Group",
+          "line": 1671
+        },
+        {
+          "name": "_MultiCommand",
+          "line": 2134
+        },
+        {
+          "name": "CommandCollection",
+          "line": 2141
+        },
+        {
+          "name": "Parameter",
+          "line": 2209
+        },
+        {
+          "name": "Option",
+          "line": 2891
+        },
+        {
+          "name": "Argument",
+          "line": 3698
+        }
+      ]
+    },
+    {
+      "path": "src/click/decorators.py",
+      "functions": [
+        {
+          "name": "pass_context",
+          "line": 28
+        },
+        {
+          "name": "pass_obj",
+          "line": 39
+        },
+        {
+          "name": "make_pass_decorator",
+          "line": 51
+        },
+        {
+          "name": "pass_meta_key",
+          "line": 100
+        },
+        {
+          "name": "command",
+          "line": 138
+        },
+        {
+          "name": "command",
+          "line": 144
+        },
+        {
+          "name": "command",
+          "line": 153
+        },
+        {
+          "name": "command",
+          "line": 163
+        },
+        {
+          "name": "command",
+          "line": 168
+        },
+        {
+          "name": "group",
+          "line": 263
+        },
+        {
+          "name": "group",
+          "line": 269
+        },
+        {
+          "name": "group",
+          "line": 278
+        },
+        {
+          "name": "group",
+          "line": 288
+        },
+        {
+          "name": "group",
+          "line": 293
+        },
+        {
+          "name": "_param_memo",
+          "line": 314
+        },
+        {
+          "name": "argument",
+          "line": 324
+        },
+        {
+          "name": "option",
+          "line": 352
+        },
+        {
+          "name": "confirmation_option",
+          "line": 380
+        },
+        {
+          "name": "password_option",
+          "line": 404
+        },
+        {
+          "name": "version_option",
+          "line": 421
+        },
+        {
+          "name": "custom_version_option",
+          "line": 559
+        },
+        {
+          "name": "help_option",
+          "line": 601
+        },
+        {
+          "name": "new_func",
+          "line": 33
+        },
+        {
+          "name": "new_func",
+          "line": 45
+        },
+        {
+          "name": "decorator",
+          "line": 76
+        },
+        {
+          "name": "decorator",
+          "line": 115
+        },
+        {
+          "name": "decorator",
+          "line": 217
+        },
+        {
+          "name": "decorator",
+          "line": 345
+        },
+        {
+          "name": "decorator",
+          "line": 373
+        },
+        {
+          "name": "callback",
+          "line": 389
+        },
+        {
+          "name": "callback",
+          "line": 499
+        },
+        {
+          "name": "show_version",
+          "line": 583
+        },
+        {
+          "name": "show_help",
+          "line": 610
+        },
+        {
+          "name": "new_func",
+          "line": 77
+        },
+        {
+          "name": "new_func",
+          "line": 116
+        }
+      ],
+      "classes": []
+    },
+    {
+      "path": "src/click/exceptions.py",
+      "functions": [
+        {
+          "name": "_join_param_hints",
+          "line": 19
+        },
+        {
+          "name": "_format_possibilities",
+          "line": 26
+        },
+        {
+          "name": "__init__",
+          "line": 44
+        },
+        {
+          "name": "format_message",
+          "line": 51
+        },
+        {
+          "name": "__str__",
+          "line": 54
+        },
+        {
+          "name": "show",
+          "line": 57
+        },
+        {
+          "name": "__init__",
+          "line": 82
+        },
+        {
+          "name": "show",
+          "line": 87
+        },
+        {
+          "name": "__init__",
+          "line": 135
+        },
+        {
+          "name": "format_message",
+          "line": 146
+        },
+        {
+          "name": "__init__",
+          "line": 173
+        },
+        {
+          "name": "format_message",
+          "line": 184
+        },
+        {
+          "name": "__str__",
+          "line": 224
+        },
+        {
+          "name": "__init__",
+          "line": 241
+        },
+        {
+          "name": "format_message",
+          "line": 262
+        },
+        {
+          "name": "__init__",
+          "line": 277
+        },
+        {
+          "name": "format_message",
+          "line": 298
+        },
+        {
+          "name": "__init__",
+          "line": 316
+        },
+        {
+          "name": "__init__",
+          "line": 335
+        },
+        {
+          "name": "show",
+          "line": 338
+        },
+        {
+          "name": "__init__",
+          "line": 348
+        },
+        {
+          "name": "format_message",
+          "line": 356
+        },
+        {
+          "name": "__init__",
+          "line": 377
+        }
+      ],
+      "classes": [
+        {
+          "name": "ClickException",
+          "line": 35
+        },
+        {
+          "name": "UsageError",
+          "line": 68
+        },
+        {
+          "name": "BadParameter",
+          "line": 114
+        },
+        {
+          "name": "MissingParameter",
+          "line": 159
+        },
+        {
+          "name": "NoSuchOption",
+          "line": 232
+        },
+        {
+          "name": "NoSuchCommand",
+          "line": 268
+        },
+        {
+          "name": "BadOptionUsage",
+          "line": 304
+        },
+        {
+          "name": "BadArgumentUsage",
+          "line": 323
+        },
+        {
+          "name": "NoArgsIsHelpError",
+          "line": 332
+        },
+        {
+          "name": "FileError",
+          "line": 342
+        },
+        {
+          "name": "Abort",
+          "line": 362
+        },
+        {
+          "name": "Exit",
+          "line": 366
+        }
+      ]
+    },
+    {
+      "path": "src/click/formatting.py",
+      "functions": [
+        {
+          "name": "measure_table",
+          "line": 14
+        },
+        {
+          "name": "iter_rows",
+          "line": 24
+        },
+        {
+          "name": "wrap_text",
+          "line": 31
+        },
+        {
+          "name": "join_options",
+          "line": 302
+        },
+        {
+          "name": "_flush_par",
+          "line": 78
+        },
+        {
+          "name": "__init__",
+          "line": 127
+        },
+        {
+          "name": "write",
+          "line": 146
+        },
+        {
+          "name": "indent",
+          "line": 150
+        },
+        {
+          "name": "dedent",
+          "line": 154
+        },
+        {
+          "name": "write_usage",
+          "line": 158
+        },
+        {
+          "name": "write_heading",
+          "line": 204
+        },
+        {
+          "name": "write_paragraph",
+          "line": 208
+        },
+        {
+          "name": "write_text",
+          "line": 213
+        },
+        {
+          "name": "write_dl",
+          "line": 229
+        },
+        {
+          "name": "section",
+          "line": 274
+        },
+        {
+          "name": "indentation",
+          "line": 289
+        },
+        {
+          "name": "getvalue",
+          "line": 297
+        }
+      ],
+      "classes": [
+        {
+          "name": "HelpFormatter",
+          "line": 110
+        }
+      ]
+    },
+    {
+      "path": "src/click/globals.py",
+      "functions": [
+        {
+          "name": "get_current_context",
+          "line": 13
+        },
+        {
+          "name": "get_current_context",
+          "line": 17
+        },
+        {
+          "name": "get_current_context",
+          "line": 20
+        },
+        {
+          "name": "push_context",
+          "line": 44
+        },
+        {
+          "name": "pop_context",
+          "line": 49
+        },
+        {
+          "name": "resolve_color_default",
+          "line": 54
+        }
+      ],
+      "classes": []
+    },
+    {
+      "path": "src/click/parser.py",
+      "functions": [
+        {
+          "name": "_unpack_args",
+          "line": 51
+        },
+        {
+          "name": "_split_opt",
+          "line": 111
+        },
+        {
+          "name": "_normalize_opt",
+          "line": 120
+        },
+        {
+          "name": "__getattr__",
+          "line": 503
+        },
+        {
+          "name": "_fetch",
+          "line": 68
+        },
+        {
+          "name": "__init__",
+          "line": 128
+        },
+        {
+          "name": "takes_value",
+          "line": 166
+        },
+        {
+          "name": "process",
+          "line": 169
+        },
+        {
+          "name": "__init__",
+          "line": 186
+        },
+        {
+          "name": "process",
+          "line": 191
+        },
+        {
+          "name": "__init__",
+          "line": 217
+        },
+        {
+          "name": "__init__",
+          "line": 241
+        },
+        {
+          "name": "add_option",
+          "line": 265
+        },
+        {
+          "name": "add_argument",
+          "line": 290
+        },
+        {
+          "name": "parse_args",
+          "line": 298
+        },
+        {
+          "name": "_process_args_for_args",
+          "line": 316
+        },
+        {
+          "name": "_process_args_for_options",
+          "line": 327
+        },
+        {
+          "name": "_match_long_opt",
+          "line": 363
+        },
+        {
+          "name": "_match_short_opt",
+          "line": 390
+        },
+        {
+          "name": "_get_value_from_state",
+          "line": 430
+        },
+        {
+          "name": "_process_opts",
+          "line": 470
+        }
+      ],
+      "classes": [
+        {
+          "name": "_Option",
+          "line": 127
+        },
+        {
+          "name": "_Argument",
+          "line": 185
+        },
+        {
+          "name": "_ParsingState",
+          "line": 216
+        },
+        {
+          "name": "_OptionParser",
+          "line": 224
+        }
+      ]
+    },
+    {
+      "path": "src/click/shell_completion.py",
+      "functions": [
+        {
+          "name": "shell_complete",
+          "line": 19
+        },
+        {
+          "name": "add_completion_class",
+          "line": 560
+        },
+        {
+          "name": "get_completion_class",
+          "line": 581
+        },
+        {
+          "name": "get_completion_class",
+          "line": 583
+        },
+        {
+          "name": "get_completion_class",
+          "line": 585
+        },
+        {
+          "name": "get_completion_class",
+          "line": 587
+        },
+        {
+          "name": "get_completion_class",
+          "line": 588
+        },
+        {
+          "name": "split_arg_string",
+          "line": 598
+        },
+        {
+          "name": "_is_incomplete_argument",
+          "line": 634
+        },
+        {
+          "name": "_start_of_option",
+          "line": 657
+        },
+        {
+          "name": "_is_incomplete_option",
+          "line": 666
+        },
+        {
+          "name": "_resolve_context",
+          "line": 691
+        },
+        {
+          "name": "_resolve_incomplete",
+          "line": 752
+        },
+        {
+          "name": "__init__",
+          "line": 88
+        },
+        {
+          "name": "__getattr__",
+          "line": 100
+        },
+        {
+          "name": "__init__",
+          "line": 306
+        },
+        {
+          "name": "func_name",
+          "line": 319
+        },
+        {
+          "name": "source_vars",
+          "line": 326
+        },
+        {
+          "name": "source",
+          "line": 338
+        },
+        {
+          "name": "get_completion_args",
+          "line": 346
+        },
+        {
+          "name": "get_completions",
+          "line": 353
+        },
+        {
+          "name": "format_completion",
+          "line": 367
+        },
+        {
+          "name": "complete",
+          "line": 375
+        },
+        {
+          "name": "_check_version",
+          "line": 395
+        },
+        {
+          "name": "source",
+          "line": 427
+        },
+        {
+          "name": "get_completion_args",
+          "line": 431
+        },
+        {
+          "name": "format_completion",
+          "line": 443
+        },
+        {
+          "name": "get_completion_args",
+          "line": 453
+        },
+        {
+          "name": "format_completion",
+          "line": 465
+        },
+        {
+          "name": "get_completion_args",
+          "line": 485
+        },
+        {
+          "name": "format_completion",
+          "line": 499
+        },
+        {
+          "name": "get_completion_args",
+          "line": 525
+        },
+        {
+          "name": "format_completion",
+          "line": 537
+        }
+      ],
+      "classes": [
+        {
+          "name": "CompletionItem",
+          "line": 67
+        },
+        {
+          "name": "_SourceVarsDict",
+          "line": 271
+        },
+        {
+          "name": "ShellComplete",
+          "line": 277
+        },
+        {
+          "name": "BashComplete",
+          "line": 388
+        },
+        {
+          "name": "ZshComplete",
+          "line": 447
+        },
+        {
+          "name": "FishComplete",
+          "line": 479
+        },
+        {
+          "name": "PowerShellComplete",
+          "line": 516
+        }
+      ]
+    },
+    {
+      "path": "src/click/termui.py",
+      "functions": [
+        {
+          "name": "_mask_hidden_input",
+          "line": 61
+        },
+        {
+          "name": "hidden_prompt_func",
+          "line": 79
+        },
+        {
+          "name": "_readline_prompt",
+          "line": 85
+        },
+        {
+          "name": "_build_prompt",
+          "line": 108
+        },
+        {
+          "name": "_format_default",
+          "line": 128
+        },
+        {
+          "name": "prompt",
+          "line": 139
+        },
+        {
+          "name": "prompt",
+          "line": 154
+        },
+        {
+          "name": "prompt",
+          "line": 168
+        },
+        {
+          "name": "confirm",
+          "line": 289
+        },
+        {
+          "name": "get_pager_file",
+          "line": 348
+        },
+        {
+          "name": "echo_via_pager",
+          "line": 367
+        },
+        {
+          "name": "progressbar",
+          "line": 403
+        },
+        {
+          "name": "progressbar",
+          "line": 423
+        },
+        {
+          "name": "progressbar",
+          "line": 443
+        },
+        {
+          "name": "clear",
+          "line": 602
+        },
+        {
+          "name": "_interpret_color",
+          "line": 616
+        },
+        {
+          "name": "style",
+          "line": 641
+        },
+        {
+          "name": "unstyle",
+          "line": 768
+        },
+        {
+          "name": "secho",
+          "line": 780
+        },
+        {
+          "name": "edit",
+          "line": 815
+        },
+        {
+          "name": "edit",
+          "line": 825
+        },
+        {
+          "name": "edit",
+          "line": 835
+        },
+        {
+          "name": "edit",
+          "line": 848
+        },
+        {
+          "name": "launch",
+          "line": 923
+        },
+        {
+          "name": "getchar",
+          "line": 957
+        },
+        {
+          "name": "raw_terminal",
+          "line": 987
+        },
+        {
+          "name": "pause",
+          "line": 993
+        },
+        {
+          "name": "prompt_func",
+          "line": 235
+        }
+      ],
+      "classes": []
+    },
+    {
+      "path": "src/click/testing.py",
+      "functions": [
+        {
+          "name": "_pause_echo",
+          "line": 71
+        },
+        {
+          "name": "make_input_stream",
+          "line": 211
+        },
+        {
+          "name": "__init__",
+          "line": 37
+        },
+        {
+          "name": "__getattr__",
+          "line": 42
+        },
+        {
+          "name": "_echo",
+          "line": 45
+        },
+        {
+          "name": "read",
+          "line": 51
+        },
+        {
+          "name": "read1",
+          "line": 54
+        },
+        {
+          "name": "readline",
+          "line": 57
+        },
+        {
+          "name": "readlines",
+          "line": 60
+        },
+        {
+          "name": "__iter__",
+          "line": 63
+        },
+        {
+          "name": "__repr__",
+          "line": 66
+        },
+        {
+          "name": "__init__",
+          "line": 95
+        },
+        {
+          "name": "start",
+          "line": 100
+        },
+        {
+          "name": "stop",
+          "line": 105
+        },
+        {
+          "name": "__init__",
+          "line": 125
+        },
+        {
+          "name": "flush",
+          "line": 129
+        },
+        {
+          "name": "write",
+          "line": 133
+        },
+        {
+          "name": "__init__",
+          "line": 150
+        },
+        {
+          "name": "__init__",
+          "line": 172
+        },
+        {
+          "name": "close",
+          "line": 184
+        },
+        {
+          "name": "fileno",
+          "line": 192
+        },
+        {
+          "name": "name",
+          "line": 203
+        },
+        {
+          "name": "mode",
+          "line": 207
+        },
+        {
+          "name": "__init__",
+          "line": 262
+        },
+        {
+          "name": "output",
+          "line": 283
+        },
+        {
+          "name": "stdout",
+          "line": 295
+        },
+        {
+          "name": "stderr",
+          "line": 302
+        },
+        {
+          "name": "__repr__",
+          "line": 312
+        },
+        {
+          "name": "__init__",
+          "line": 359
+        },
+        {
+          "name": "get_default_prog_name",
+          "line": 381
+        },
+        {
+          "name": "make_env",
+          "line": 388
+        },
+        {
+          "name": "isolation",
+          "line": 398
+        },
+        {
+          "name": "invoke",
+          "line": 595
+        },
+        {
+          "name": "isolated_filesystem",
+          "line": 741
+        },
+        {
+          "name": "visible_input",
+          "line": 474
+        },
+        {
+          "name": "hidden_input",
+          "line": 485
+        },
+        {
+          "name": "_getchar",
+          "line": 494
+        },
+        {
+          "name": "should_strip_ansi",
+          "line": 505
+        },
+        {
+          "name": "_patched_pdb_init",
+          "line": 524
+        }
+      ],
+      "classes": [
+        {
+          "name": "EchoingStdin",
+          "line": 32
+        },
+        {
+          "name": "_FDCapture",
+          "line": 80
+        },
+        {
+          "name": "BytesIOCopy",
+          "line": 117
+        },
+        {
+          "name": "StreamMixer",
+          "line": 138
+        },
+        {
+          "name": "_NamedTextIOWrapper",
+          "line": 156
+        },
+        {
+          "name": "Result",
+          "line": 231
+        },
+        {
+          "name": "CliRunner",
+          "line": 317
+        }
+      ]
+    },
+    {
+      "path": "src/click/types.py",
+      "functions": [
+        {
+          "name": "_is_file_like",
+          "line": 1046
+        },
+        {
+          "name": "_guess_type",
+          "line": 1311
+        },
+        {
+          "name": "convert_type",
+          "line": 1347
+        },
+        {
+          "name": "convert_type",
+          "line": 1349
+        },
+        {
+          "name": "convert_type",
+          "line": 1353
+        },
+        {
+          "name": "convert_type",
+          "line": 1356
+        },
+        {
+          "name": "to_info_dict",
+          "line": 122
+        },
+        {
+          "name": "__call__",
+          "line": 144
+        },
+        {
+          "name": "__call__",
+          "line": 152
+        },
+        {
+          "name": "__call__",
+          "line": 159
+        },
+        {
+          "name": "get_metavar",
+          "line": 169
+        },
+        {
+          "name": "get_missing_message",
+          "line": 172
+        },
+        {
+          "name": "convert",
+          "line": 179
+        },
+        {
+          "name": "split_envvar_value",
+          "line": 205
+        },
+        {
+          "name": "fail",
+          "line": 215
+        },
+        {
+          "name": "shell_complete",
+          "line": 224
+        },
+        {
+          "name": "arity",
+          "line": 247
+        },
+        {
+          "name": "__init__",
+          "line": 268
+        },
+        {
+          "name": "to_info_dict",
+          "line": 272
+        },
+        {
+          "name": "convert",
+          "line": 275
+        },
+        {
+          "name": "convert",
+          "line": 295
+        },
+        {
+          "name": "__repr__",
+          "line": 300
+        },
+        {
+          "name": "convert",
+          "line": 307
+        },
+        {
+          "name": "__repr__",
+          "line": 325
+        },
+        {
+          "name": "__init__",
+          "line": 375
+        },
+        {
+          "name": "to_info_dict",
+          "line": 381
+        },
+        {
+          "name": "_normalized_mapping",
+          "line": 388
+        },
+        {
+          "name": "normalize_choice",
+          "line": 406
+        },
+        {
+          "name": "get_metavar",
+          "line": 426
+        },
+        {
+          "name": "get_missing_message",
+          "line": 444
+        },
+        {
+          "name": "convert",
+          "line": 454
+        },
+        {
+          "name": "get_invalid_choice_message",
+          "line": 478
+        },
+        {
+          "name": "__repr__",
+          "line": 492
+        },
+        {
+          "name": "shell_complete",
+          "line": 495
+        },
+        {
+          "name": "__init__",
+          "line": 547
+        },
+        {
+          "name": "to_info_dict",
+          "line": 554
+        },
+        {
+          "name": "get_metavar",
+          "line": 557
+        },
+        {
+          "name": "_try_to_convert_date",
+          "line": 560
+        },
+        {
+          "name": "convert",
+          "line": 566
+        },
+        {
+          "name": "__repr__",
+          "line": 589
+        },
+        {
+          "name": "convert",
+          "line": 598
+        },
+        {
+          "name": "__init__",
+          "line": 642
+        },
+        {
+          "name": "to_info_dict",
+          "line": 656
+        },
+        {
+          "name": "convert",
+          "line": 666
+        },
+        {
+          "name": "_clamp",
+          "line": 700
+        },
+        {
+          "name": "_describe_range",
+          "line": 717
+        },
+        {
+          "name": "__repr__",
+          "line": 731
+        },
+        {
+          "name": "__repr__",
+          "line": 740
+        },
+        {
+          "name": "_clamp",
+          "line": 761
+        },
+        {
+          "name": "__repr__",
+          "line": 772
+        },
+        {
+          "name": "__init__",
+          "line": 794
+        },
+        {
+          "name": "_clamp",
+          "line": 809
+        },
+        {
+          "name": "str_to_bool",
+          "line": 856
+        },
+        {
+          "name": "convert",
+          "line": 870
+        },
+        {
+          "name": "__repr__",
+          "line": 884
+        },
+        {
+          "name": "convert",
+          "line": 891
+        },
+        {
+          "name": "__repr__",
+          "line": 906
+        },
+        {
+          "name": "__init__",
+          "line": 954
+        },
+        {
+          "name": "to_info_dict",
+          "line": 968
+        },
+        {
+          "name": "resolve_lazy_flag",
+          "line": 975
+        },
+        {
+          "name": "convert",
+          "line": 984
+        },
+        {
+          "name": "shell_complete",
+          "line": 1029
+        },
+        {
+          "name": "__init__",
+          "line": 1107
+        },
+        {
+          "name": "to_info_dict",
+          "line": 1136
+        },
+        {
+          "name": "coerce_path_result",
+          "line": 1147
+        },
+        {
+          "name": "convert",
+          "line": 1161
+        },
+        {
+          "name": "shell_complete",
+          "line": 1235
+        },
+        {
+          "name": "__init__",
+          "line": 1272
+        },
+        {
+          "name": "to_info_dict",
+          "line": 1275
+        },
+        {
+          "name": "name",
+          "line": 1282
+        },
+        {
+          "name": "arity",
+          "line": 1286
+        },
+        {
+          "name": "convert",
+          "line": 1289
+        },
+        {
+          "name": "__class_getitem__",
+          "line": 113
+        }
+      ],
+      "classes": [
+        {
+          "name": "ParamTypeInfoDict",
+          "line": 60
+        },
+        {
+          "name": "ParamType",
+          "line": 65
+        },
+        {
+          "name": "CompositeParamType",
+          "line": 242
+        },
+        {
+          "name": "FuncParamType",
+          "line": 264
+        },
+        {
+          "name": "UnprocessedParamType",
+          "line": 292
+        },
+        {
+          "name": "StringParamType",
+          "line": 304
+        },
+        {
+          "name": "Choice",
+          "line": 342
+        },
+        {
+          "name": "DateTimeInfoDict",
+          "line": 518
+        },
+        {
+          "name": "DateTime",
+          "line": 522
+        },
+        {
+          "name": "_NumberParamTypeBase",
+          "line": 593
+        },
+        {
+          "name": "_NumberRangeBase",
+          "line": 632
+        },
+        {
+          "name": "IntParamType",
+          "line": 736
+        },
+        {
+          "name": "IntRange",
+          "line": 744
+        },
+        {
+          "name": "FloatParamType",
+          "line": 768
+        },
+        {
+          "name": "FloatRange",
+          "line": 776
+        },
+        {
+          "name": "BoolParamType",
+          "line": 819
+        },
+        {
+          "name": "UUIDParameterType",
+          "line": 888
+        },
+        {
+          "name": "FileInfoDict",
+          "line": 910
+        },
+        {
+          "name": "File",
+          "line": 915
+        },
+        {
+          "name": "PathInfoDict",
+          "line": 1050
+        },
+        {
+          "name": "Path",
+          "line": 1059
+        },
+        {
+          "name": "TupleInfoDict",
+          "line": 1254
+        },
+        {
+          "name": "Tuple",
+          "line": 1258
+        },
+        {
+          "name": "OptionHelpExtra",
+          "line": 1433
+        },
+        {
+          "name": "FuncParamTypeInfoDict",
+          "line": 253
+        },
+        {
+          "name": "FuncParamTypeInfoDict",
+          "line": 260
+        },
+        {
+          "name": "ChoiceInfoDict",
+          "line": 332
+        },
+        {
+          "name": "ChoiceInfoDict",
+          "line": 337
+        },
+        {
+          "name": "NumberRangeInfoDict",
+          "line": 616
+        },
+        {
+          "name": "NumberRangeInfoDict",
+          "line": 624
+        }
+      ]
+    },
+    {
+      "path": "src/click/utils.py",
+      "functions": [
+        {
+          "name": "_posixify",
+          "line": 32
+        },
+        {
+          "name": "_safecall",
+          "line": 36
+        },
+        {
+          "name": "make_str",
+          "line": 52
+        },
+        {
+          "name": "_make_default_short_help",
+          "line": 62
+        },
+        {
+          "name": "echo",
+          "line": 240
+        },
+        {
+          "name": "_get_binary_stream",
+          "line": 337
+        },
+        {
+          "name": "_get_text_stream",
+          "line": 354
+        },
+        {
+          "name": "open_file",
+          "line": 381
+        },
+        {
+          "name": "format_filename",
+          "line": 430
+        },
+        {
+          "name": "get_app_dir",
+          "line": 472
+        },
+        {
+          "name": "_detect_program_name",
+          "line": 550
+        },
+        {
+          "name": "_expand_args",
+          "line": 605
+        },
+        {
+          "name": "__getattr__",
+          "line": 657
+        },
+        {
+          "name": "wrapper",
+          "line": 42
+        },
+        {
+          "name": "__init__",
+          "line": 120
+        },
+        {
+          "name": "__getattr__",
+          "line": 145
+        },
+        {
+          "name": "__repr__",
+          "line": 148
+        },
+        {
+          "name": "open",
+          "line": 153
+        },
+        {
+          "name": "close",
+          "line": 171
+        },
+        {
+          "name": "close_intelligently",
+          "line": 176
+        },
+        {
+          "name": "__enter__",
+          "line": 183
+        },
+        {
+          "name": "__exit__",
+          "line": 186
+        },
+        {
+          "name": "__iter__",
+          "line": 194
+        },
+        {
+          "name": "__init__",
+          "line": 216
+        },
+        {
+          "name": "__getattr__",
+          "line": 219
+        },
+        {
+          "name": "__enter__",
+          "line": 222
+        },
+        {
+          "name": "__exit__",
+          "line": 225
+        },
+        {
+          "name": "__repr__",
+          "line": 233
+        },
+        {
+          "name": "__iter__",
+          "line": 236
+        },
+        {
+          "name": "__init__",
+          "line": 534
+        },
+        {
+          "name": "flush",
+          "line": 537
+        },
+        {
+          "name": "__getattr__",
+          "line": 546
+        }
+      ],
+      "classes": [
+        {
+          "name": "_LazyFile",
+          "line": 103
+        },
+        {
+          "name": "_KeepOpenFile",
+          "line": 199
+        },
+        {
+          "name": "_PacifyFlushWrapper",
+          "line": 521
+        }
+      ]
+    }
+  ],
+  "test_files": [
+    "tests/test_abort_interrupt.py",
+    "tests/test_arguments.py",
+    "tests/test_basic.py",
+    "tests/test_chain.py",
+    "tests/test_command_decorators.py",
+    "tests/test_commands.py",
+    "tests/test_compat.py",
+    "tests/test_context.py",
+    "tests/test_custom_classes.py",
+    "tests/test_defaults.py",
+    "tests/test_deprecations.py",
+    "tests/test_exceptions/test_FileError.py",
+    "tests/test_formatting.py",
+    "tests/test_imports.py",
+    "tests/test_info_dict.py",
+    "tests/test_normalization.py",
+    "tests/test_options.py",
+    "tests/test_parser.py",
+    "tests/test_shell_completion.py",
+    "tests/test_stream_lifecycle.py",
+    "tests/test_termui.py",
+    "tests/test_testing.py",
+    "tests/test_types/test_Choice.py",
+    "tests/test_types/test_File.py",
+    "tests/test_types/test_FloatRange.py",
+    "tests/test_types/test_FuncParamType.py",
+    "tests/test_types/test_IntRange.py",
+    "tests/test_types/test_ParamType.py",
+    "tests/test_types/test_Path.py",
+    "tests/test_types/test_convert_type.py",
+    "tests/test_utils/test_KeepOpenFile.py",
+    "tests/test_utils/test_LazyFile.py",
+    "tests/test_utils/test__detect_program_name.py",
+    "tests/test_utils/test__expand_args.py",
+    "tests/test_utils/test_confirm.py",
+    "tests/test_utils/test_echo.py",
+    "tests/test_utils/test_echo_via_pager.py",
+    "tests/test_utils/test_format_filename.py",
+    "tests/test_utils/test_make_default_short_help.py",
+    "tests/test_utils/test_open_file.py",
+    "tests/test_utils/test_prompt.py",
+    "tests/test_utils/test_sentinel.py",
+    "tests/test_utils/test_style.py"
+  ],
+  "caveat": "Static inventory only; it does not prove a proposed feature is absent."
+}

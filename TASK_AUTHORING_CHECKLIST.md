@@ -1,0 +1,12 @@
+# Task authoring checklist
+- [ ] Feature is absent at the exact pinned baseline commit.
+- [ ] Feature is not a bug fix and differs substantively from the other four tasks.
+- [ ] instruction.md is self-contained with objective acceptance criteria.
+- [ ] Reference patch applies cleanly to the pinned SHA.
+- [ ] Feature tests fail on baseline and pass with oracle patch.
+- [ ] Selected regression tests pass on baseline and after patch.
+- [ ] Tests are deterministic and require no external network/credentials.
+- [ ] Docker environment builds successfully.
+- [ ] Harbor 0.25.x accepts task.toml and package.
+- [ ] nop reward is 0.0; oracle reward is 1.0.
+- [ ] Save logs, hashes, model/prompt versions and run metadata.

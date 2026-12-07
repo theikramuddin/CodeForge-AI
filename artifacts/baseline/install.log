@@ -1,0 +1,24 @@
+Obtaining file:///C:/Users/Admin/OneDrive/Documents/CodeForge_Click_Implementation/workspace/click
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: click
+  Building editable for click (pyproject.toml): started
+  Building editable for click (pyproject.toml): finished with status 'done'
+  Created wheel for click: filename=click-8.5.1-py3-none-any.whl size=3165 sha256=9657529d8a97e66f8e138356c784767ed4af364b90d45de23dff5b8b07e7bf83
+  Stored in directory: C:\Users\Admin\AppData\Local\Temp\pip-ephem-wheel-cache-rpquich8\wheels\68\89\e6\9526e2b027079fea1687b1aae59164c43b2a0f476916dd38dd
+Successfully built click
+Installing collected packages: click
+  Attempting uninstall: click
+    Found existing installation: click 8.5.1
+    Uninstalling click-8.5.1:
+      Successfully uninstalled click-8.5.1
+Successfully installed click-8.5.1
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip

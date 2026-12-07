@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .venv/
 _pycache_/
 *.py[cod]
@@ -6,3 +7,6 @@ _pycache_/
 node_modules/
 dist/
 .env
+=======
+node_modules
+>>>>>>> 5091563d36f2174b480ac79814a224b6bdae2316

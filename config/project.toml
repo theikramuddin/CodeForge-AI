@@ -1,7 +1,7 @@
 [repository]
 name = "click"
 url = "https://github.com/pallets/click.git"
-path = "C:/Users/Admin/OneDrive/Documents/CodeForge_Click_Implementation/workspace/click"
+path = "C:/Users/Admin/OneDrive/Documents/CodeForge-AI/click"
 base_ref = "57292a92a56908efe3fd1e5bfaaea4a658181aa8"
 base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
 language = "python"
@@ -15,3 +15,4 @@ version = "0.25.*"
 [generation]
 required_task_count = 5
 status = "draft"
+
